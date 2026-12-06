@@ -1,4 +1,4 @@
-# SaMD-Regulatory-Classifier
+# samd_classifier.py
 Python-based automated software tool for EU MDR Rule 11 medical device classification and risk assessment (ISO 14971).
 
 # SaMD Regulatory Classification & Risk Assessment Tool (EU MDR 2017/745)
