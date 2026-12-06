@@ -1,0 +1,31 @@
+import json
+
+def classify_samd(device_name, intended_purpose, risk_score):
+    print(f"--- Performing EU MDR Rule 11 evaluation for: {device_name} ---")
+
+    if intended_purpose.lower().strip() == "diagnosis" and risk_score > 5:
+        classification = "Class IIb - High Risk Software. Clinical evaluation required."
+    elif intended_purpose.lower().strip() == "diagnosis":
+        classification = "Class IIa - Medium Risk Software. Notified Body assessment required."
+    else:
+        classification = "Class I - Low Risk Software. Self-certification applicable."
+
+    return {
+        "device_name": device_name,
+        "intended_purpose": intended_purpose,
+        "risk_score": risk_score,
+        "classification": classification
+    }
+
+results = [
+    classify_samd("CardioScan AI", "diagnosis", 8),
+    classify_samd("Wellness Tracker", "monitoring", 3)
+]
+
+for item in results:
+    print(f"Result for {item['device_name']}: {item['classification']}")
+
+with open("samd_results.json", "w", encoding="utf-8") as file:
+    json.dump(results, file, ensure_ascii=False, indent=4)
+
+print("Results successfully saved to samd_results.json.")
