@@ -9,8 +9,8 @@ An automated Python tool for preliminary regulatory risk classification of **Sof
 - 
 ```
 ## How to Run
-```bash
-python samd_classifier.py
+Run the script directly in your terminal:
+`python samd_classifier.py`
 
 ## Author
 **Tsvetan** — MedTech & Regulatory Compliance Enthusiast | Python Developer
