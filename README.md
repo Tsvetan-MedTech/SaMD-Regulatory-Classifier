@@ -6,10 +6,7 @@ An automated Python tool for preliminary regulatory risk classification of **Sof
 - **Rule 11 Risk Classification:** Evaluates intended medical purpose (`diagnosis` vs. `monitoring`) and clinical risk score to assign **Class I**, **Class IIa**, or **Class IIb**.
 - **Automated JSON Reporting:** Exports evaluation results to `samd_results.json` for audit trails and regulatory documentation.
 - **Clean Architecture:** Modular Python implementation with standardized input validation.
-
-## How to Run
-```bash
-python samd_classifier.py
+- 
 ```
 
 ## Author
