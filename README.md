@@ -8,6 +8,9 @@ An automated Python tool for preliminary regulatory risk classification of **Sof
 - **Clean Architecture:** Modular Python implementation with standardized input validation.
 - 
 ```
+## How to Run
+```bash
+python samd_classifier.py
 
 ## Author
 **Tsvetan** — MedTech & Regulatory Compliance Enthusiast | Python Developer
