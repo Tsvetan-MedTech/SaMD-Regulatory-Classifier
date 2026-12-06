@@ -7,7 +7,6 @@ An automated Python tool for preliminary regulatory risk classification of **Sof
 - **Automated JSON Reporting:** Exports evaluation results to `samd_results.json` for audit trails and regulatory documentation.
 - **Clean Architecture:** Modular Python implementation with standardized input validation.
 - 
-```
 ## How to Run
 Run the script directly in your terminal:
 `python samd_classifier.py`
